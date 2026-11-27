@@ -4,7 +4,7 @@ A hands-on, AI-assisted introduction to the K-Nearest Neighbors algorithm. You w
 
 ## Open the notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/knn-workshop/blob/main/knn_student.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/notthatbravo/knn-workshop/blob/main/knn_student.ipynb)
 
 1. Click the badge above. You need a Google account.
 2. In Colab, click File > Save a copy in Drive. Your work then saves to your own Drive.
@@ -38,16 +38,6 @@ All datasets ship with scikit-learn. The notebook downloads no files.
 Gemini is your tutor, not your answer key. Use it to get hints, explanations, and code reviews. The notebook has "Ask Gemini" prompts at good points to try.
 
 One rule: when the AI tells you something, test it with code.
-
-## For the instructor
-
-Before the session:
-
-1. Replace `YOUR_USERNAME` in the badge link with your GitHub username.
-2. Run `knn_solution.ipynb` in Colab once, from top to bottom, to make sure that it works.
-3. Open `knn_student.ipynb` in Colab and add the Custom Instructions below for Gemini. Custom Instructions save with the notebook, so every student copy gets them.
-4. Put a short link or QR code to this repo on your first slide.
-5. Share `knn_solution.ipynb` after the session.
 
 Suggested Custom Instructions for Gemini:
 
