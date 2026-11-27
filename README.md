@@ -4,7 +4,7 @@ A hands-on, AI-assisted introduction to the K-Nearest Neighbors algorithm. You w
 
 ## Open the notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/notthatbravo/knn-workshop/blob/main/knn_student.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/notthatbravo/ssg535-ml-knn/blob/main/knn_student.ipynb)
 
 1. Click the badge above. You need a Google account.
 2. In Colab, click File > Save a copy in Drive. Your work then saves to your own Drive.
